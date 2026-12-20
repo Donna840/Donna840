@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello there, I'm Donna840 ⚡
 
-<!--
-**Donna840/Donna840** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who is into yoga and kayaking
 
-Here are some ideas to get you started:
+> Hi! Software engineer · C# · Arabic native, Swedish speaker · films
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Rust & WebAssembly, TypeScript & React, Go, Scala, SQL, PHP
+
+### Currently
+
+- 🔨 Building a bot for personal use
+- 🧪 Exploring open source
+
+### Who am I
+
+- 💬 Ask me about testing
+- ⚡ Big on notebooks
+
+### Spoken languages
+
+- Conversational Dutch
+
+### Fun fact
+
+- ⚡ I enjoy reading other people's dotfiles.
